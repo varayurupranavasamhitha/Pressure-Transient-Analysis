@@ -7,7 +7,7 @@ An interactive web-based Pressure Transient Analysis (PTA) tool built with Strea
 - Developed log-log derivative plots for improved flow regime identification and reservoir diagnostics.
 - Integrated modular Python workflows (NumPy, Pandas, Matplotlib) for scalable reservoir engineering analysis.
 
-**Author:** Samhitha ([github.com/pranavasamhitha](https://github.com/pranavasamhitha))
+ ([github.com/pranavasamhitha](https://github.com/pranavasamhitha))
 
 ## What it does
 
